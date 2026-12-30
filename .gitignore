@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+data/db.json
+data/db.json.bak
+data/db.json.tmp
+data/uploads/
+.impeccable/

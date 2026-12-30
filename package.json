@@ -1,0 +1,31 @@
+{
+  "name": "gfd-farewell-voting",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Live QR voting & results platform for Ghori Fashion Designer Farewell Event & Fashion Show",
+  "scripts": {
+    "dev": "vite",
+    "dev:server": "node server/index.js",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "preview": "node server/index.js"
+  },
+  "dependencies": {
+    "@fontsource/big-shoulders-display": "^5.2.5",
+    "@fontsource/jetbrains-mono": "^5.2.5",
+    "@fontsource/schibsted-grotesk": "^5.2.5",
+    "@phosphor-icons/react": "^2.1.10",
+    "@upstash/redis": "^1.41.1",
+    "express": "^5.3.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^5.2.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.6"
+  }
+}
